@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate NYC Itinerary Guide (2026) – How to  Plan Your Perfect New York City Trip</title>
+<meta name="description" content="Learn how to plan the perfect New York City itinerary with this complete guide. Discover neighborhood planning, transportation tips, budgeting, reservations, and expert advice." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================= */
+/* TOKENS                        */
+/* ============================= */
+:root{
+  --bg:#FAFAF8;
+  --bg-card:#FFFFFF;
+  --text:#222222;
+  --text-secondary:#5F6368;
+  --border:#E5E7EB;
+  --accent:#FFC107;
+  --accent-ink:#3D2E00;
+  --navy:#0F172A;
+  --navy-soft:#1B2A4A;
+  --success:#16A34A;
+  --warning:#F59E0B;
+  --error:#DC2626;
+  --info:#2563EB;
+  --purple:#7C3AED;
+  --font-head:'Manrope',sans-serif;
+  --font-body:'Inter',sans-serif;
+  --max-read:760px;
+  --radius-card:20px;
+  --shadow-card:0 1px 2px rgba(15,23,42,0.04), 0 8px 24px -8px rgba(15,23,42,0.08);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-body);
+  font-size:19px;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;border-radius:14px;}
+a{color:inherit;}
+::selection{background:rgba(255,193,7,0.35);}
+
+h1,h2,h3,h4{
+  font-family:var(--font-head);
+  font-weight:800;
+  line-height:1.15;
+  margin:0 0 0.5em 0;
+  letter-spacing:-0.01em;
+  color:var(--navy);
+}
+p{margin:0 0 1.2em 0;}
+strong{font-weight:700;color:var(--text);}
+
+/* Focus states */
+a:focus-visible, button:focus-visible, summary:focus-visible{
+  outline:2px solid var(--info);
+  outline-offset:3px;
+  border-radius:4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+}
+
+/* ============================= */
+/* PROGRESS BAR                  */
+/* ============================= */
+.progress-track{
+  position:fixed;
+  top:0; left:0; right:0;
+  height:3px;
+  background:rgba(15,23,42,0.06);
+  z-index:1000;
+}
+.progress-fill{
+  height:100%;
+  width:0%;
+  background:var(--accent);
+  transition:width 0.12s linear;
+}
+.progress-label{
+  position:fixed;
+  top:10px; right:18px;
+  font-family:var(--font-head);
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:0.04em;
+  color:var(--navy);
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  padding:5px 10px;
+  border-radius:20px;
+  z-index:1000;
+  box-shadow:var(--shadow-card);
+  display:none;
+}
+@media (min-width:1000px){
+  .progress-label{display:block;}
+}
+
+/* ============================= */
+/* MOBILE TOP BAR                */
+/* ============================= */
+.mobile-bar{
+  position:sticky;
+  top:3px;
+  z-index:900;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:14px 18px;
+  background:rgba(250,250,248,0.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+}
+.mobile-bar .title{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:15px;
+  color:var(--navy);
+  flex:1;
+}
+.menu-btn{
+  background:none;
+  border:1px solid var(--border);
+  border-radius:10px;
+  width:38px;height:38px;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;
+}
+.menu-btn svg{width:18px;height:18px;}
+@media (min-width:1000px){
+  .mobile-bar{display:none;}
+}
+
+/* ============================= */
+/* LAYOUT                        */
+/* ============================= */
+.layout{
+  max-width:1320px;
+  margin:0 auto;
+  padding:0 28px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0;
+}
+@media (min-width:1000px){
+  .layout{
+    grid-template-columns:248px minmax(0,var(--max-read)) 220px;
+    gap:44px;
+    align-items:start;
+    justify-content:center;
+  }
+}
+
+/* ---- Left sidebar ---- */
+.sidebar-left{
+  display:none;
+}
+@media (min-width:1000px){
+  .sidebar-left{
+    display:block;
+    position:sticky;
+    top:28px;
+    padding-top:28px;
+    max-height:calc(100vh - 40px);
+    overflow-y:auto;
+  }
+}
+.sidebar-left .guide-title{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:16px;
+  color:var(--navy);
+  margin-bottom:4px;
+}
+.sidebar-left .guide-sub{
+  font-size:13px;
+  color:var(--text-secondary);
+  margin-bottom:20px;
+}
+.toc-list{
+  list-style:none;
+  margin:0; padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.toc-list a{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:500;
+  color:var(--text-secondary);
+  padding:8px 10px;
+  border-radius:10px;
+  transition:background 0.15s, color 0.15s;
+}
+.toc-list a:hover{
+  background:rgba(15,23,42,0.04);
+  color:var(--text);
+}
+.toc-list a.active{
+  background:rgba(255,193,7,0.16);
+  color:var(--navy);
+  font-weight:700;
+}
+.toc-mark{
+  width:18px;height:18px;
+  flex:none;
+  border-radius:50%;
+  border:1.5px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:10px;
+  color:transparent;
+}
+.toc-list a.done .toc-mark{
+  background:var(--success);
+  border-color:var(--success);
+  color:#fff;
+}
+.toc-list a.active .toc-mark{
+  border-color:var(--accent);
+  background:var(--accent);
+  color:var(--accent-ink);
+}
+.toc-mark svg{width:10px;height:10px;}
+.sidebar-left .mini-progress{
+  margin-top:22px;
+  padding-top:18px;
+  border-top:1px solid var(--border);
+}
+.mini-progress .pct{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:22px;
+  color:var(--navy);
+}
+.mini-progress .bar{
+  height:6px;
+  background:var(--border);
+  border-radius:6px;
+  margin-top:8px;
+  overflow:hidden;
+}
+.mini-progress .bar-fill{
+  height:100%;
+  width:0%;
+  background:var(--accent);
+  border-radius:6px;
+  transition:width 0.15s;
+}
+
+/* ---- Right sidebar ---- */
+.sidebar-right{display:none;}
+@media (min-width:1000px){
+  .sidebar-right{
+    display:block;
+    position:sticky;
+    top:28px;
+    padding-top:28px;
+    max-height:calc(100vh - 40px);
+    overflow-y:auto;
+  }
+}
+.sidebar-right .label{
+  font-size:12px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:0.06em;
+  color:var(--text-secondary);
+  margin-bottom:12px;
+}
+.onpage-list{
+  list-style:none;margin:0;padding:0;
+  display:flex;flex-direction:column;gap:2px;
+  border-left:2px solid var(--border);
+}
+.onpage-list a{
+  display:block;
+  text-decoration:none;
+  font-size:13.5px;
+  color:var(--text-secondary);
+  padding:6px 14px;
+  border-left:2px solid transparent;
+  margin-left:-2px;
+  transition:color 0.15s, border-color 0.15s;
+}
+.onpage-list a:hover{color:var(--text);}
+.onpage-list a.active{
+  color:var(--navy);
+  font-weight:700;
+  border-left-color:var(--accent);
+}
+
+/* ---- Mobile drawer ---- */
+.drawer-overlay{
+  position:fixed;inset:0;
+  background:rgba(15,23,42,0.45);
+  z-index:1100;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity 0.2s;
+}
+.drawer-overlay.open{opacity:1;pointer-events:auto;}
+.drawer{
+  position:fixed;
+  top:0;left:0;
+  width:84%;max-width:340px;height:100%;
+  background:var(--bg-card);
+  z-index:1101;
+  transform:translateX(-100%);
+  transition:transform 0.25s ease;
+  padding:24px 22px;
+  overflow-y:auto;
+  box-shadow:8px 0 30px rgba(0,0,0,0.15);
+}
+.drawer.open{transform:translateX(0);}
+.drawer-close{
+  background:none;border:1px solid var(--border);
+  border-radius:10px;width:36px;height:36px;
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:18px; cursor:pointer;
+}
+.drawer-close svg{width:16px;height:16px;}
+
+/* ============================= */
+/* MAIN CONTENT                  */
+/* ============================= */
+.main-content{
+  min-width:0;
+  padding-bottom:80px;
+}
+
+/* ---- HERO ---- */
+.hero{
+  padding:64px 0 40px;
+  text-align:left;
+}
+.hero .eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-family:var(--font-head);
+  font-weight:700;
+  font-size:13px;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  color:var(--navy);
+  background:rgba(255,193,7,0.18);
+  padding:6px 14px;
+  border-radius:30px;
+  margin-bottom:22px;
+}
+.hero h1{
+  font-size:50px;
+  margin-bottom:18px;
+}
+.hero .lede{
+  font-size:21px;
+  color:var(--text-secondary);
+  line-height:1.6;
+  max-width:620px;
+  margin-bottom:28px;
+  font-family:var(--font-body);
+  font-weight:400;
+}
+.hero .meta-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  font-size:14px;
+  color:var(--text-secondary);
+  margin-bottom:32px;
+}
+.hero .meta-row span{
+  display:flex;align-items:center;gap:6px;
+}
+.hero .stars{color:var(--accent);}
+.hero-ctas{
+  display:flex;flex-wrap:wrap;gap:14px;
+  margin-bottom:40px;
+}
+
+.btn{
+  font-family:var(--font-head);
+  font-weight:700;
+  font-size:15px;
+  border-radius:16px;
+  padding:15px 26px;
+  border:none;
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  transition:transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{
+  background:var(--accent);
+  color:var(--accent-ink);
+  box-shadow:0 10px 24px -8px rgba(255,193,7,0.55);
+}
+.btn-secondary{
+  background:var(--navy);
+  color:#fff;
+}
+.btn-ghost{
+  background:transparent;
+  color:var(--navy);
+  border:1.5px solid var(--border);
+}
+
+.hero-stat-cards{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+@media (min-width:640px){
+  .hero-stat-cards{grid-template-columns:repeat(5,1fr);}
+}
+.stat-card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:16px 14px;
+  text-align:center;
+}
+.stat-card .num{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:20px;
+  color:var(--navy);
+  display:block;
+}
+.stat-card .lab{
+  font-size:12.5px;
+  color:var(--text-secondary);
+  margin-top:4px;
+  line-height:1.3;
+}
+
+/* ---- PART DIVIDER ---- */
+.part-section{padding-top:8px;}
+.part-divider{
+  margin:64px 0 36px;
+  padding-top:48px;
+  border-top:1px solid var(--border);
+}
+.part-divider .part-eyebrow{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:13px;
+  letter-spacing:0.12em;
+  color:var(--navy);
+  background:var(--navy);
+  color:#fff;
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:8px;
+  margin-bottom:18px;
+}
+.part-divider h2{
+  font-size:38px;
+  margin-bottom:14px;
+}
+.part-divider .part-meta{
+  display:flex;
+  gap:16px;
+  font-size:14px;
+  color:var(--text-secondary);
+}
+.part-divider .part-meta span{display:flex;align-items:center;gap:6px;}
+
+h3{
+  font-size:26px;
+  margin-top:2.2em;
+  scroll-margin-top:90px;
+}
+h3:first-of-type{margin-top:1.4em;}
+h4{
+  font-size:20px;
+  margin-top:1.6em;
+  color:var(--text);
+}
+
+/* ---- LISTS ---- */
+ul.plain, ol.plain{padding-left:1.3em;margin:0 0 1.2em;}
+ul.plain li, ol.plain li{margin-bottom:0.5em;}
+
+.tag-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+  margin:24px 0;
+  padding:0;list-style:none;
+}
+@media (min-width:560px){
+  .tag-grid{grid-template-columns:1fr 1fr;}
+}
+.tag-grid li{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:12px 14px;
+  font-size:16.5px;
+  line-height:1.45;
+}
+.tag-grid .dot{
+  flex:none;
+  width:8px;height:8px;
+  border-radius:50%;
+  background:var(--accent);
+  margin-top:9px;
+}
+
+/* ---- CARDS ---- */
+.card-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:18px;
+  margin:28px 0;
+}
+@media (min-width:640px){
+  .card-grid.cols-2{grid-template-columns:1fr 1fr;}
+}
+@media (min-width:640px){
+  .card-grid.cols-3{grid-template-columns:repeat(3,1fr);}
+}
+.card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:var(--radius-card);
+  padding:28px;
+  box-shadow:var(--shadow-card);
+  transition:transform 0.18s ease, box-shadow 0.18s ease;
+}
+.card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 4px 8px rgba(15,23,42,0.05), 0 16px 32px -10px rgba(15,23,42,0.14);
+}
+.card .card-icon{
+  width:42px;height:42px;
+  border-radius:11px;
+  background:rgba(255,193,7,0.18);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:16px;
+  font-size:19px;
+}
+.card h4{margin-top:0;font-size:19px;}
+.card .card-tag{
+  display:inline-block;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+  color:var(--navy);
+  background:rgba(15,23,42,0.06);
+  padding:4px 10px;
+  border-radius:20px;
+  margin-bottom:12px;
+}
+.card p{font-size:16px;color:var(--text-secondary);margin-bottom:0.8em;}
+.card .card-list{
+  list-style:none;padding:0;margin:14px 0 0;
+  display:flex;flex-wrap:wrap;gap:6px;
+}
+.card .card-list li{
+  font-size:13.5px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:5px 10px;
+  color:var(--text);
+}
+
+/* Cluster cards (Part 4) */
+.cluster-card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:var(--radius-card);
+  padding:28px;
+  margin-bottom:18px;
+  box-shadow:var(--shadow-card);
+}
+.cluster-card .cluster-head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:14px;
+}
+.cluster-card h4{margin:0;font-size:21px;}
+.cluster-card .time-badge{
+  flex:none;
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--accent-ink);
+  background:var(--accent);
+  padding:5px 11px;
+  border-radius:20px;
+  white-space:nowrap;
+}
+.cluster-card .perfect-for{
+  font-size:13.5px;
+  color:var(--text-secondary);
+  margin-bottom:14px;
+}
+.cluster-card .perfect-for b{color:var(--text);font-weight:600;}
+.cluster-card .highlight-chips{
+  list-style:none;display:flex;flex-wrap:wrap;gap:8px;
+  padding:0;margin:0;
+}
+.cluster-card .highlight-chips li{
+  font-size:13.5px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:6px 11px;
+}
+.cluster-card p.cluster-note{
+  margin-top:14px;margin-bottom:0;
+  font-size:15.5px;color:var(--text-secondary);
+}
+
+/* ---- CALLOUTS ---- */
+.callout{
+  border-radius:16px;
+  padding:22px 24px;
+  margin:28px 0;
+  border-left:4px solid;
+}
+.callout .callout-title{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:14.5px;
+  display:flex;align-items:center;gap:8px;
+  margin-bottom:8px;
+}
+.callout p:last-child{margin-bottom:0;}
+.callout p{font-size:17px;}
+.callout-tip{background:#FFF9E8;border-color:var(--accent);}
+.callout-mistake{background:#FFF1F2;border-color:var(--error);}
+.callout-local{background:#EFF6FF;border-color:var(--info);}
+.callout-summary{background:#F0FDF4;border-color:var(--success);}
+.callout-splurge{background:#F5F0FE;border-color:var(--purple);}
+
+/* ---- CTA DARK ---- */
+.cta-dark{
+  background:linear-gradient(160deg, var(--navy) 0%, var(--navy-soft) 100%);
+  border-radius:22px;
+  padding:40px 36px;
+  margin:40px 0;
+  color:#fff;
+}
+.cta-dark .cta-eyebrow{
+  font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:10px;
+}
+.cta-dark h4{
+  color:#fff;font-size:25px;margin-bottom:14px;
+}
+.cta-dark .cta-feature-list{
+  list-style:none;padding:0;margin:18px 0 26px;
+  display:grid;grid-template-columns:1fr;gap:8px;
+}
+@media (min-width:520px){
+  .cta-dark .cta-feature-list{grid-template-columns:1fr 1fr;}
+}
+.cta-dark .cta-feature-list li{
+  font-size:15.5px;
+  color:rgba(255,255,255,0.85);
+  display:flex;align-items:center;gap:8px;
+}
+.cta-dark .cta-feature-list li svg{
+  flex:none;width:15px;height:15px;color:var(--success);
+}
+.cta-dark p{color:rgba(255,255,255,0.78);font-size:16.5px;}
+.cta-dark .btn-primary{box-shadow:0 10px 26px -6px rgba(255,193,7,0.4);}
+
+/* ---- TIMELINE (reservations) ---- */
+.timeline-wrap{
+  margin:30px 0;
+  overflow-x:auto;
+  padding-bottom:6px;
+  scrollbar-width:thin;
+}
+.timeline{
+  display:flex;
+  gap:0;
+  min-width:560px;
+  position:relative;
+}
+.timeline::before{
+  content:'';
+  position:absolute;
+  top:19px;left:0;right:0;
+  height:2px;
+  background:var(--border);
+}
+.timeline-stop{
+  flex:1;
+  padding:0 14px 0 0;
+  position:relative;
+}
+.timeline-stop .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:var(--accent);
+  border:3px solid var(--bg);
+  outline:2px solid var(--accent);
+  margin-bottom:14px;
+  position:relative;z-index:2;
+}
+.timeline-stop .when{
+  font-family:var(--font-head);font-weight:800;
+  font-size:14px;color:var(--navy);margin-bottom:10px;
+}
+.timeline-stop ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;}
+.timeline-stop li{
+  font-size:14.5px;color:var(--text-secondary);
+  background:var(--bg-card);border:1px solid var(--border);
+  border-radius:9px;padding:7px 10px;
+}
+
+/* ---- DAY PHASES (Part 7) ---- */
+.day-phase{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:14px;
+  margin:14px 0 26px;
+  padding:20px 22px;
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:16px;
+}
+@media (min-width:600px){
+  .day-phase{grid-template-columns:160px 1fr;align-items:start;}
+}
+.day-phase .phase-time{
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:14.5px;
+  color:var(--navy);
+  background:rgba(255,193,7,0.18);
+  padding:6px 12px;
+  border-radius:9px;
+  display:inline-block;
+  white-space:nowrap;
+}
+.day-phase .phase-body p{font-size:16.5px;margin-bottom:0.7em;}
+.day-phase .phase-body ul{margin:8px 0 0;padding-left:1.2em;font-size:15.5px;color:var(--text-secondary);}
+
+/* ---- FLOW (Part 6 day-build example) ---- */
+.flow{
+  display:flex;flex-direction:column;align-items:flex-start;gap:0;
+  margin:24px 0;
+}
+.flow .flow-step{
+  background:var(--bg-card);border:1px solid var(--border);
+  border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;
+}
+.flow .flow-arrow{
+  font-size:18px;color:var(--text-secondary);
+  padding:6px 0 6px 24px;
+}
+
+/* ---- CHECKLIST ---- */
+.checklist-block{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:26px 26px 20px;
+  margin:26px 0;
+}
+.checklist-block .checklist-head{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:14px;gap:12px;
+}
+.checklist-block h4{margin:0;font-size:18px;}
+.copy-btn{
+  font-family:var(--font-body);
+  font-size:13px;font-weight:600;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:7px 12px;
+  cursor:pointer;
+  display:flex;align-items:center;gap:6px;
+  color:var(--text);
+  transition:background 0.15s;
+  flex:none;
+}
+.copy-btn:hover{background:#F0F0EC;}
+.copy-btn svg{width:13px;height:13px;}
+ul.check-items{list-style:none;padding:0;margin:0;}
+ul.check-items li{
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:16.5px;
+  padding:8px 0;
+  border-bottom:1px solid var(--border);
+}
+ul.check-items li:last-child{border-bottom:none;}
+ul.check-items .check-icon{
+  flex:none;width:20px;height:20px;border-radius:6px;
+  background:rgba(22,163,74,0.12);
+  display:flex;align-items:center;justify-content:center;
+  margin-top:1px;
+}
+ul.check-items .check-icon svg{width:12px;height:12px;color:var(--success);}
+
+/* ---- BUDGET INTERACTIVE CARDS ---- */
+.budget-cards{
+  display:grid;grid-template-columns:1fr;gap:12px;margin:26px 0 0;
+}
+@media (min-width:640px){
+  .budget-cards{grid-template-columns:repeat(3,1fr);}
+}
+.budget-card{
+  background:var(--bg-card);
+  border:2px solid var(--border);
+  border-radius:16px;
+  padding:20px;
+  cursor:pointer;
+  text-align:left;
+  font-family:var(--font-body);
+  transition:border-color 0.15s, background 0.15s;
+}
+.budget-card:hover{border-color:rgba(255,193,7,0.6);}
+.budget-card.active{
+  border-color:var(--accent);
+  background:rgba(255,193,7,0.07);
+}
+.budget-card .b-title{
+  font-family:var(--font-head);font-weight:800;font-size:17px;color:var(--navy);
+  margin-bottom:4px;
+}
+.budget-card .b-sub{font-size:13.5px;color:var(--text-secondary);}
+.budget-detail{
+  margin-top:16px;
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:24px;
+  display:none;
+}
+.budget-detail.show{display:block;}
+.budget-detail ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;}
+.budget-detail li{
+  font-size:16px;display:flex;gap:10px;align-items:flex-start;
+}
+.budget-detail li::before{
+  content:'';width:6px;height:6px;border-radius:50%;
+  background:var(--accent);margin-top:9px;flex:none;
+}
+
+/* ---- TIER CARDS (Part 5) ---- */
+.tier-card{
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:22px 24px;
+  margin-bottom:14px;
+  background:var(--bg-card);
+  display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
+}
+.tier-card .tier-num{
+  font-family:var(--font-head);font-weight:800;font-size:22px;
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;flex:none;
+}
+.tier-card h4{margin:0 0 6px;font-size:18px;}
+.tier-card p{font-size:15.5px;color:var(--text-secondary);margin-bottom:6px;}
+.tier-card .examples{
+  font-size:14px;color:var(--text-secondary);
+}
+.tier-1 .tier-num{background:var(--success);}
+.tier-2 .tier-num{background:var(--info);}
+.tier-3 .tier-num{background:var(--warning);}
+.tier-4 .tier-num{background:#9CA3AF;}
+
+/* ---- TRAVELER TYPE CARDS (Part 3) ---- */
+.traveler-grid{
+  display:grid;grid-template-columns:1fr;gap:14px;margin:26px 0;
+}
+@media (min-width:640px){
+  .traveler-grid{grid-template-columns:1fr 1fr;}
+}
+.traveler-card{
+  border:1px solid var(--border);
+  background:var(--bg-card);
+  border-radius:16px;
+  padding:20px 22px;
+}
+.traveler-card .t-name{
+  font-family:var(--font-head);font-weight:800;font-size:16.5px;
+  color:var(--navy);margin-bottom:6px;
+}
+.traveler-card p{font-size:15px;color:var(--text-secondary);margin-bottom:8px;}
+.traveler-card .t-tags{display:flex;flex-wrap:wrap;gap:6px;}
+.traveler-card .t-tags span{
+  font-size:12px;background:var(--bg);border:1px solid var(--border);
+  border-radius:8px;padding:4px 8px;color:var(--text-secondary);
+}
+
+/* ---- TOOLTIP TERMS ---- */
+.term{
+  border-bottom:1.5px dotted var(--text-secondary);
+  cursor:help;
+  position:relative;
+  font-weight:600;
+}
+.term .tip{
+  position:absolute;
+  bottom:140%;left:50%;
+  transform:translateX(-50%) translateY(6px);
+  background:var(--navy);
+  color:#fff;
+  font-family:var(--font-body);
+  font-weight:400;
+  font-size:13.5px;
+  line-height:1.4;
+  padding:10px 12px;
+  border-radius:10px;
+  width:220px;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity 0.15s, transform 0.15s;
+  z-index:50;
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+.term:hover .tip, .term:focus .tip{
+  opacity:1;
+  transform:translateX(-50%) translateY(0);
+}
+
+/* ---- PREV/NEXT NAV ---- */
+.part-nav{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  margin-top:48px;
+  padding-top:28px;
+  border-top:1px solid var(--border);
+}
+.part-nav a{
+  flex:1;
+  text-decoration:none;
+  border:1px solid var(--border);
+  background:var(--bg-card);
+  border-radius:14px;
+  padding:16px 18px;
+  display:flex;
+  flex-direction:column;
+  transition:border-color 0.15s, transform 0.15s;
+}
+.part-nav a:hover{border-color:var(--accent);transform:translateY(-2px);}
+.part-nav a.next{text-align:right;align-items:flex-end;}
+.part-nav .nav-label{font-size:12px;color:var(--text-secondary);margin-bottom:4px;}
+.part-nav .nav-title{font-family:var(--font-head);font-weight:700;font-size:15px;color:var(--navy);}
+
+/* ---- FOOTER ---- */
+.site-footer{
+  background:var(--navy);
+  color:rgba(255,255,255,0.85);
+  margin-top:80px;
+  padding:64px 28px 40px;
+  border-radius:32px 32px 0 0;
+}
+.footer-inner{max-width:1100px;margin:0 auto;}
+.site-footer h3{color:#fff;font-size:26px;margin-bottom:10px;}
+.site-footer .sub{color:rgba(255,255,255,0.6);margin-bottom:32px;font-size:16px;}
+.footer-cards{
+  display:grid;grid-template-columns:1fr;gap:14px;
+}
+@media (min-width:640px){
+  .footer-cards{grid-template-columns:repeat(3,1fr);}
+}
+.footer-card{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.12);
+  border-radius:16px;
+  padding:18px 20px;
+  text-decoration:none;
+  color:#fff;
+  display:block;
+  transition:background 0.15s;
+}
+.footer-card:hover{background:rgba(255,255,255,0.11);}
+.footer-card .fc-title{font-family:var(--font-head);font-weight:700;font-size:15.5px;margin-bottom:4px;}
+.footer-card .fc-sub{font-size:13.5px;color:rgba(255,255,255,0.55);}
+.footer-bottom{
+  margin-top:40px;padding-top:24px;
+  border-top:1px solid rgba(255,255,255,0.12);
+  font-size:13px;color:rgba(255,255,255,0.45);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+}
+
+/* ---- MOBILE STICKY CTA ---- */
+.sticky-cta{
+  position:fixed;
+  left:14px;right:14px;bottom:14px;
+  background:var(--navy);
+  color:#fff;
+  border-radius:18px;
+  padding:14px 16px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.25);
+  z-index:950;
+  transform:translateY(120%);
+  transition:transform 0.3s ease;
+}
+.sticky-cta.show{transform:translateY(0);}
+.sticky-cta .sc-text{flex:1;font-size:13.5px;line-height:1.3;}
+.sticky-cta .sc-text b{display:block;font-size:14.5px;font-family:var(--font-head);}
+.sticky-cta a.btn-primary{padding:10px 16px;font-size:13.5px;flex:none;}
+.sticky-cta .sc-close{
+  background:none;border:none;color:rgba(255,255,255,0.6);
+  font-size:18px;cursor:pointer;padding:0 2px;flex:none;
+}
+@media (min-width:1000px){
+  .sticky-cta{display:none;}
+}
+
+@media (max-width:999px){
+  .hero h1{font-size:36px;}
+  .part-divider h2{font-size:28px;}
+  body{font-size:18px;}
+  .cta-dark{padding:28px 22px;}
+  .btn{width:100%;justify-content:center;}
+  .hero-ctas .btn{width:100%;}
+}
+</style>
+</head>
+<body>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+<div class="progress-label" id="progressLabel">0% Complete</div>
+
+<div class="mobile-bar">
+  <button class="menu-btn" id="menuOpenBtn" aria-label="Open table of contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="title">Ultimate NYC Itinerary Guide</div>
+</div>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<nav class="drawer" id="drawer" aria-label="Table of contents">
+  <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <div class="guide-title">Ultimate NYC Itinerary Guide</div>
+  <div class="guide-sub">10 chapters &middot; complete planning system</div>
+  <ul class="toc-list" id="tocListMobile"></ul>
+</nav>
+
+<div class="layout">
+
+  <aside class="sidebar-left">
+    <div class="guide-title">Ultimate NYC Itinerary Guide</div>
+    <div class="guide-sub">10 chapters &middot; complete planning system</div>
+    <ul class="toc-list" id="tocListDesktop"></ul>
+    <div class="mini-progress">
+      <span class="pct" id="miniPct">0%</span> complete
+      <div class="bar"><div class="bar-fill" id="miniBarFill"></div></div>
+    </div>
+  </aside>
+
+  <main class="main-content" id="mainContent">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="eyebrow">Updated June 2026</div>
+      <h1>Ultimate NYC Itinerary Guide</h1>
+      <p class="lede">Plan your New York City trip like a local. Everything you need to build the perfect itinerary &mdash; from your first decision to your last subway ride.</p>
+      <div class="meta-row">
+        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span>Trusted by thousands of NYC travelers</span>
+        <span>&middot;</span>
+        <span>45&ndash;60 minute read</span>
+        <span>&middot;</span>
+        <span>Beginner friendly</span>
+      </div>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://payhip.com/b/9U4MA" target="_blank" rel="noopener">Get the NYC Tourist Google Map</a>
+        <a class="btn btn-ghost" href="#part1">Jump to Part 1</a>
+      </div>
+      <div class="hero-stat-cards">
+        <div class="stat-card"><span class="num">10</span><span class="lab">Chapters</span></div>
+        <div class="stat-card"><span class="num">&#8734;</span><span class="lab">Complete Planning System</span></div>
+        <div class="stat-card"><span class="num">&#10003;</span><span class="lab">Interactive Checklists</span></div>
+        <div class="stat-card"><span class="num">$&ndash;$$$</span><span class="lab">Works for Any Budget</span></div>
+        <div class="stat-card"><span class="num">2026</span><span class="lab">Updated for 2026</span></div>
+      </div>
+    </section>
+
+    <!-- ============ PART 1 ============ -->
+    <section class="part-section" id="part1" data-part="1" data-title="Before You Plan Anything">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 1</div>
+        <h2>Before You Plan Anything</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 5 minute read</span></div>
+      </div>
+
+      <h3 id="p1-mistake">The Biggest Mistake Most Visitors Make</h3>
+      <p>The first thing many travelers do after booking their flights is search for &ldquo;Best Things to Do in New York City.&rdquo; While that seems logical, it&rsquo;s actually one of the biggest reasons people end up with rushed, exhausting itineraries.</p>
+      <p>New York City isn&rsquo;t a destination where you can simply work through a checklist of attractions. It&rsquo;s a city made up of vibrant neighborhoods, each with its own atmosphere, food scene, landmarks, and experiences. A well-planned itinerary isn&rsquo;t about seeing the most attractions&mdash;it&rsquo;s about seeing the right attractions in the right order.</p>
+      <p>Before you start booking observation decks, Broadway shows, or museum tickets, spend a few minutes answering the questions below. These answers will shape every decision you make throughout the rest of this guide.</p>
+
+      <h3 id="p1-step1">Step 1: Decide What Kind of NYC Trip You Want</h3>
+      <p>There is no &ldquo;perfect&rdquo; NYC itinerary because every traveler has different priorities. Are you dreaming of watching the sun set from an observation deck? Exploring hidden neighborhoods? Photographing iconic landmarks? Trying legendary New York pizza? Watching Broadway shows? Start by identifying what excites you the most.</p>
+      <p>Ask yourself:</p>
+      <ul class="tag-grid">
+        <li><span class="dot"></span>Is this your first visit to New York City?</li>
+        <li><span class="dot"></span>Are you visiting specifically for Christmas?</li>
+        <li><span class="dot"></span>Are you traveling as a couple, family, or solo?</li>
+        <li><span class="dot"></span>Do you enjoy museums or would you rather explore neighborhoods?</li>
+        <li><span class="dot"></span>Are you interested in food experiences?</li>
+        <li><span class="dot"></span>Is shopping important?</li>
+        <li><span class="dot"></span>Do you want a fast-paced trip or a slower vacation?</li>
+      </ul>
+      <p>Your answers will become the foundation of your itinerary.</p>
+
+      <h3 id="p1-step2">Step 2: Decide How Many Days You Really Have</h3>
+      <p>Your trip length determines your pacing&mdash;not just the number of attractions you can visit. A common mistake is assuming that an extra day means adding five more attractions. In reality, additional days should allow you to explore more comfortably, enjoy longer meals, discover neighborhoods, and leave room for spontaneous experiences.</p>
+      <div class="card-grid cols-3">
+        <div class="card"><div class="card-tag">2 Days</div><p>Focus only on NYC&rsquo;s most iconic attractions.</p></div>
+        <div class="card"><div class="card-tag">3 Days</div><p>Perfect for covering the major highlights while exploring one neighborhood in depth.</p></div>
+        <div class="card"><div class="card-tag">4 Days</div><p>The ideal first-time visit &mdash; enough time for landmarks, neighborhoods, museums, and Broadway.</p></div>
+        <div class="card"><div class="card-tag">5 Days</div><p>A relaxed pace with opportunities to explore beyond Midtown Manhattan.</p></div>
+        <div class="card"><div class="card-tag">6&ndash;7 Days</div><p>Enough time to experience New York more like a local, including Brooklyn, Queens, and hidden neighborhoods.</p></div>
+      </div>
+      <div class="callout callout-summary">
+        <div class="callout-title">&#9989; Quick Summary</div>
+        <p>More days should mean <strong>more experiences</strong>, not simply more attractions.</p>
+      </div>
+
+      <h3 id="p1-step3">Step 3: Understand Your Travel Pace</h3>
+      <p>Every traveler moves differently. Some people enjoy seeing as much as possible from sunrise until midnight. Others prefer sitting in a caf&eacute; overlooking Washington Square Park for an hour before wandering into a bookstore. Neither approach is right or wrong &mdash; ask yourself honestly:</p>
+      <div class="card-grid cols-3">
+        <div class="card">
+          <div class="card-icon">&#9889;</div>
+          <h4>Fast Explorer</h4>
+          <p>&ldquo;I enjoy seeing as many attractions as possible.&rdquo; You&rsquo;ll likely enjoy packed sightseeing days and early mornings.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#9878;&#65039;</div>
+          <h4>Balanced Traveler</h4>
+          <p>&ldquo;I want to experience the highlights while still having time to relax.&rdquo; This is the style most first-time visitors enjoy.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#9749;</div>
+          <h4>Slow Traveler</h4>
+          <p>&ldquo;I&rsquo;d rather experience fewer places deeply.&rdquo; You&rsquo;ll probably spend longer in museums, neighborhoods, and parks.</p>
+        </div>
+      </div>
+      <p>Knowing your travel pace now will help prevent overplanning later.</p>
+
+      <h3 id="p1-step4">Step 4: Set Your Budget Early</h3>
+      <p>Budget isn&rsquo;t just about choosing a hotel. It influences nearly every part of your trip, including:</p>
+      <ul class="tag-grid">
+        <li><span class="dot"></span>Accommodation</li>
+        <li><span class="dot"></span>Transportation</li>
+        <li><span class="dot"></span>Broadway tickets</li>
+        <li><span class="dot"></span>Observation decks</li>
+        <li><span class="dot"></span>Restaurants</li>
+        <li><span class="dot"></span>Museums</li>
+        <li><span class="dot"></span>Attraction passes</li>
+        <li><span class="dot"></span>Shopping &amp; airport transfers</li>
+      </ul>
+      <p>Many travelers underestimate how quickly sightseeing costs add up. Planning your budget before building your itinerary makes it much easier to decide which attractions are truly worth paying for.</p>
+
+      <h3 id="p1-step5">Step 5: Choose Your Season</h3>
+      <p>New York changes dramatically throughout the year. A perfect summer itinerary would feel completely different in December.</p>
+      <div class="card-grid cols-2">
+        <div class="card"><h4>&#10052;&#65039; Winter</h4><p>Cold temperatures, shorter daylight hours, Christmas decorations, holiday markets, ice skating, and festive crowds.</p></div>
+        <div class="card"><h4>&#127800; Spring</h4><p>Comfortable temperatures, blooming parks, and fewer crowds make this one of the best seasons for walking.</p></div>
+        <div class="card"><h4>&#9728;&#65039; Summer</h4><p>Long daylight hours allow more sightseeing per day, but heat and humidity can be intense.</p></div>
+        <div class="card"><h4>&#127809; Fall</h4><p>Cool weather, autumn colors, and comfortable walking conditions &mdash; one of the city&rsquo;s most beautiful seasons.</p></div>
+      </div>
+
+      <h3 id="p1-step6">Step 6: Plan Around Your Arrival and Departure</h3>
+      <p>Your first and last days are rarely full sightseeing days. Flights get delayed. Immigration can take longer than expected. Jet lag is real. Instead of booking expensive timed attractions immediately after arriving, keep your first day flexible.</p>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; Pro Tip</div>
+        <p>Great arrival-day activities include walking around Times Square, visiting Bryant Park, casual shopping, a relaxed dinner nearby, or simply exploring your neighborhood. Avoid squeezing major attractions into the final hours before your flight &mdash; a relaxed departure day reduces stress and makes for a much more enjoyable ending to your trip.</p>
+      </div>
+
+      <p>Congratulations &mdash; you&rsquo;ve already done something most travelers skip. Instead of planning attractions first, you&rsquo;ve built the foundation of your trip. Next, it&rsquo;s time to understand how New York City actually works.</p>
+
+      <div class="part-nav">
+        <a class="prev" href="#top"><span class="nav-label">Back to</span><span class="nav-title">Guide Overview</span></a>
+        <a class="next" href="#part2"><span class="nav-label">Next</span><span class="nav-title">Part 2 &middot; Understand NYC Like a Local</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 2 ============ -->
+    <section class="part-section" id="part2" data-part="2" data-title="Understand NYC Like a Local">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 2</div>
+        <h2>Understand NYC Like a Local</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 6 minute read</span></div>
+      </div>
+
+      <h3 id="p2-geography">Why Geography Matters More Than Your Attraction List</h3>
+      <p>One of the biggest mistakes first-time visitors make isn&rsquo;t choosing the wrong attractions. It&rsquo;s choosing them in the wrong order. Many tourists unknowingly travel back and forth across Manhattan multiple times in a single day. The result:</p>
+      <ul class="tag-grid">
+        <li><span class="dot"></span>Hours wasted on transportation</li>
+        <li><span class="dot"></span>Unnecessary walking</li>
+        <li><span class="dot"></span>Missed reservations</li>
+        <li><span class="dot"></span>Rushed meals</li>
+        <li><span class="dot"></span>Exhaustion before dinner</li>
+      </ul>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; The Secret</div>
+        <p><strong>Plan by neighborhood&mdash;not by popularity.</strong> Once you understand how New York is laid out, you&rsquo;ll naturally create smoother, more enjoyable days.</p>
+      </div>
+
+      <h3 id="p2-boroughs">Manhattan Isn&rsquo;t Just &ldquo;Manhattan&rdquo;</h3>
+      <p>Although many visitors think of Manhattan as one destination, it actually contains several distinct areas that are best explored separately.</p>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Lower Manhattan</h4></div>
+        <p class="perfect-for">The historic heart of New York. This area deserves its own sightseeing day.</p>
+        <ul class="highlight-chips">
+          <li>Statue of Liberty ferries</li><li>Battery Park</li><li>Wall Street</li><li>Charging Bull</li><li>9/11 Memorial</li><li>One World Observatory</li><li><span class="term">Oculus<span class="tip">A striking white-ribbed transit hub and shopping center at the World Trade Center site.</span></span></li><li>South Street Seaport</li>
+        </ul>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Midtown</h4></div>
+        <p class="perfect-for">This is the New York most people imagine. Because many attractions are within walking distance, Midtown is ideal for your first full sightseeing day.</p>
+        <ul class="highlight-chips">
+          <li>Times Square</li><li>Rockefeller Center</li><li>Fifth Avenue</li><li>Broadway</li><li>Bryant Park</li><li>Grand Central Terminal</li><li>Empire State Building</li><li><span class="term">SUMMIT One Vanderbilt<span class="tip">An immersive observation experience with mirrored rooms and glass-floor skyboxes above Midtown.</span></span></li>
+        </ul>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Uptown</h4></div>
+        <p class="perfect-for">A slower-paced part of Manhattan filled with museums and parks. Plan a relaxed day here rather than combining it with Lower Manhattan.</p>
+        <ul class="highlight-chips">
+          <li>Central Park</li><li>The Metropolitan Museum of Art</li><li>American Museum of Natural History</li><li>Upper West Side</li><li>Upper East Side</li>
+        </ul>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Brooklyn</h4></div>
+        <p class="perfect-for">Some of the city&rsquo;s best skyline views and neighborhood experiences. Many travelers only visit Brooklyn Bridge, but Brooklyn deserves far more time than a quick photo stop.</p>
+        <ul class="highlight-chips">
+          <li>DUMBO</li><li>Brooklyn Heights</li><li>Williamsburg</li><li>Prospect Park</li>
+        </ul>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Queens</h4></div>
+        <p class="perfect-for">Incredible international food, waterfront parks, and neighborhoods like Long Island City and Astoria. Perfect for returning visitors or anyone wanting a different side of the city.</p>
+      </div>
+
+      <h3 id="p2-grid">Learn the Grid System</h3>
+      <div class="callout callout-local">
+        <div class="callout-title">&#128205; Local Tip</div>
+        <p>Most streets run east to west. Most avenues run north to south. Street numbers increase as you travel north. Once you understand this pattern, you&rsquo;ll quickly be able to estimate walking distances without constantly checking Google Maps.</p>
+      </div>
+
+      <h3 id="p2-golden">The Golden Rule of Itinerary Planning</h3>
+      <p>Never build your itinerary around individual attractions. Build it around neighborhoods.</p>
+      <div class="card-grid cols-2">
+        <div class="card">
+          <div class="card-tag">Scattered &mdash; avoid this</div>
+          <h4>One list, no order</h4>
+          <ul class="card-list">
+            <li>Empire State Building</li><li>Brooklyn Bridge</li><li>Central Park</li><li>Wall Street</li><li>Rockefeller Center</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-tag">Grouped &mdash; do this</div>
+          <h4>Midtown Day</h4>
+          <ul class="card-list">
+            <li>Empire State Building</li><li>Rockefeller Center</li><li>Bryant Park</li><li>Fifth Avenue</li><li>Times Square</li><li>Grand Central</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card-grid cols-2">
+        <div class="card">
+          <div class="card-tag">Lower Manhattan Day</div>
+          <ul class="card-list">
+            <li>Wall Street</li><li>Charging Bull</li><li>9/11 Memorial</li><li>One World Observatory</li><li>Battery Park</li><li>Statue of Liberty Ferry</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p>This simple change can easily save several hours over the course of your trip.</p>
+        </div>
+      </div>
+
+      <h3 id="p2-walk">Expect to Walk More Than You Think</h3>
+      <div class="callout callout-local">
+        <div class="callout-title">&#128205; Local Tip</div>
+        <p>Even if you plan to use the subway frequently, New York is still a walking city. Most visitors average between <strong>20,000 and 30,000 steps per day</strong>. Comfortable shoes aren&rsquo;t optional&mdash;they&rsquo;re essential. You&rsquo;ll also appreciate a water bottle, a portable charger, a comfortable backpack, and weather-appropriate clothing.</p>
+      </div>
+      <p><strong>Subway between neighborhoods. Walk within neighborhoods.</strong> Ride the subway to Midtown, spend several hours exploring everything within walking distance, then return to the subway only once you&rsquo;re ready to move to another part of the city. This approach minimizes transportation time while maximizing sightseeing.</p>
+
+      <h3 id="p2-cities">Think of NYC as a Collection of Small Cities</h3>
+      <p>Each neighborhood has its own personality. Chelsea feels different from Greenwich Village. The Financial District feels different from SoHo. Williamsburg feels different from Midtown. Instead of rushing through every area, allow yourself enough time to appreciate each neighborhood&rsquo;s unique atmosphere.</p>
+
+      <div class="part-nav">
+        <a class="prev" href="#part1"><span class="nav-label">Previous</span><span class="nav-title">Part 1 &middot; Before You Plan Anything</span></a>
+        <a class="next" href="#part3"><span class="nav-label">Next</span><span class="nav-title">Part 3 &middot; Decide Your Travel Style</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 3 ============ -->
+    <section class="part-section" id="part3" data-part="3" data-title="Decide Your Travel Style">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 3</div>
+        <h2>Decide Your Travel Style</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 6 minute read</span></div>
+      </div>
+
+      <h3 id="p3-build">Build an Itinerary Around You</h3>
+      <p>The internet is full of &ldquo;perfect&rdquo; New York itineraries. The problem? Most assume every traveler wants exactly the same vacation. In reality, two people visiting NYC for five days can have completely different dream trips. That&rsquo;s why before choosing attractions, you should first decide what type of traveler you are.</p>
+
+      <h3 id="p3-types">The Nine Traveler Types</h3>
+      <div class="traveler-grid">
+        <div class="traveler-card">
+          <div class="t-name">The Classic First-Time Visitor</div>
+          <p>Focuses on New York&rsquo;s world-famous landmarks. Perfect if you&rsquo;ve never visited NYC before.</p>
+          <div class="t-tags"><span>Statue of Liberty</span><span>Central Park</span><span>Times Square</span><span>Broadway</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Christmas Traveler</div>
+          <p>If visiting between November and early January, your itinerary should revolve around seasonal experiences &mdash; these require earlier reservations.</p>
+          <div class="t-tags"><span>Rockefeller Tree</span><span>Holiday Windows</span><span>Bryant Park Village</span><span>Dyker Heights</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Food Explorer</div>
+          <p>Builds an itinerary around neighborhoods known for food rather than attractions. Leave room for spontaneous discoveries.</p>
+          <div class="t-tags"><span>Pizza</span><span>Bagels</span><span>Chinatown</span><span>Chelsea Market</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Skyline Hunter</div>
+          <p>Itinerary revolves around sunrise and sunset. Golden hour planning matters more than attraction count.</p>
+          <div class="t-tags"><span>Observation decks</span><span>DUMBO</span><span>Roosevelt Island</span><span>Rooftop bars</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Museum Lover</div>
+          <p>Dedicates proper time to museums rather than rushing through them. Pairs well with nearby parks and restaurants.</p>
+          <div class="t-tags"><span>The Met</span><span>MoMA</span><span>AMNH</span><span>Guggenheim</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Broadway Fan</div>
+          <p>Broadway shows become the centerpiece. Plan lighter afternoons before performances and reserve restaurants near the theater district.</p>
+          <div class="t-tags"><span>Evening shows</span><span>Theater district</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Family Traveler</div>
+          <p>Usually enjoys slower pacing with more flexibility. Avoid squeezing too many ticketed attractions into one day.</p>
+          <div class="t-tags"><span>Central Park</span><span>Zoos</span><span>Interactive museums</span><span>Playground breaks</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Luxury Traveler</div>
+          <p>Focuses on experiences rather than quantity. Quality over quantity guides the itinerary.</p>
+          <div class="t-tags"><span>Fine dining</span><span>Five-star hotels</span><span>Private tours</span></div>
+        </div>
+        <div class="traveler-card">
+          <div class="t-name">The Budget Traveler</div>
+          <p>An unforgettable NYC trip doesn&rsquo;t have to be expensive. Many of the city&rsquo;s best experiences cost little or nothing.</p>
+          <div class="t-tags"><span>Free parks</span><span>Staten Island Ferry</span><span>Free viewpoints</span></div>
+        </div>
+      </div>
+
+      <h3 id="p3-mix">Mix and Match</h3>
+      <p>Most travelers don&rsquo;t fit neatly into a single category. You might be 50% Food Explorer, 30% Skyline Hunter, and 20% Broadway Fan &mdash; that&rsquo;s perfectly normal.</p>
+      <div class="callout callout-summary">
+        <div class="callout-title">&#9989; Quick Summary</div>
+        <p>Your itinerary should reflect your personal interests&mdash;not someone else&rsquo;s checklist.</p>
+      </div>
+
+      <h3 id="p3-formula">The Formula for the Perfect NYC Itinerary</h3>
+      <p>By now, you&rsquo;ve completed the three most important steps in planning your trip. Your perfect itinerary is simply the combination of:</p>
+      <div class="card-grid cols-3">
+        <div class="card"><h4>Trip Length</h4></div>
+        <div class="card"><h4>Travel Style</h4></div>
+        <div class="card"><h4>Season</h4></div>
+        <div class="card"><h4>Budget</h4></div>
+        <div class="card"><h4>Energy Level</h4></div>
+      </div>
+      <p>Everything else in this guide&mdash;from attraction grouping and transportation to restaurant planning&mdash;will build on this foundation. Now that you understand what kind of trip you&rsquo;re planning and how New York is organized, you&rsquo;re ready to start building your daily itinerary like a local instead of a tourist.</p>
+
+      <div class="part-nav">
+        <a class="prev" href="#part2"><span class="nav-label">Previous</span><span class="nav-title">Part 2 &middot; Understand NYC Like a Local</span></a>
+        <a class="next" href="#part4"><span class="nav-label">Next</span><span class="nav-title">Part 4 &middot; The Attraction Planning System</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 4 ============ -->
+    <section class="part-section" id="part4" data-part="4" data-title="The Attraction Planning System">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 4</div>
+        <h2>The Attraction Planning System</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 7 minute read</span></div>
+      </div>
+
+      <h3 id="p4-secret">The Secret to Building an Efficient NYC Itinerary</h3>
+      <p>If there&rsquo;s one lesson that will completely change the way you plan your New York trip, it&rsquo;s this: <strong>don&rsquo;t plan by attractions &mdash; plan by neighborhoods.</strong></p>
+      <p>Most first-time visitors build a list of places they want to see and then arrange them in whatever order seems convenient. Unfortunately, New York City doesn&rsquo;t work that way. You might accidentally visit the Empire State Building in the morning, travel all the way downtown for the Statue of Liberty, head back to Midtown for a Broadway show, and then cross into Brooklyn for sunset. On paper, that itinerary looks exciting. In reality, you&rsquo;ve spent hours on the subway and walked far more than necessary.</p>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; The Rule</div>
+        <p>Choose one neighborhood (or two adjacent neighborhoods) each day and explore everything there before moving on.</p>
+      </div>
+
+      <h3 id="p4-anchor">Build Every Day Around One &ldquo;Anchor Attraction&rdquo;</h3>
+      <p>Every sightseeing day should begin with one major experience &mdash; think of it as your day&rsquo;s anchor. Examples include the Statue of Liberty, a Broadway show, SUMMIT One Vanderbilt, the Empire State Building, Top of the Rock, The Met, AMNH, or One World Observatory. Once your anchor attraction is fixed, simply add nearby attractions, caf&eacute;s, restaurants, parks, and viewpoints within walking distance.</p>
+
+      <h3 id="p4-clusters">The NYC Neighborhood Clusters</h3>
+      <p>Below are the core sightseeing zones that almost every visitor should use when planning their itinerary.</p>
+
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Cluster 1 &mdash; Midtown Manhattan</h4><span class="time-badge">1 Full Day</span></div>
+        <p class="perfect-for"><b>Perfect for:</b> First-time visitors</p>
+        <ul class="highlight-chips">
+          <li>Times Square</li><li>Rockefeller Center</li><li>Top of the Rock</li><li>SUMMIT One Vanderbilt</li><li>Grand Central Terminal</li><li>Bryant Park</li><li>NY Public Library</li><li>Fifth Avenue</li><li>St. Patrick&rsquo;s Cathedral</li><li>Radio City</li><li>Broadway</li><li>Empire State Building</li>
+        </ul>
+        <p class="cluster-note">Most attractions are less than a 15-minute walk apart, making this one of the easiest areas to explore entirely on foot.</p>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Cluster 2 &mdash; Lower Manhattan</h4></div>
+        <p class="perfect-for"><b>Perfect for:</b> History lovers, first-time visitors, harbor views</p>
+        <ul class="highlight-chips">
+          <li>Statue of Liberty Ferry</li><li>Battery Park</li><li>Wall Street</li><li>Charging Bull</li><li>Fearless Girl</li><li>Trinity Church</li><li>Federal Hall</li><li>9/11 Memorial</li><li>One World Observatory</li><li>Oculus</li><li>Stone Street</li><li>South Street Seaport</li>
+        </ul>
+        <p class="cluster-note">This area combines American history, financial landmarks, and some of the city&rsquo;s most significant memorials.</p>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Cluster 3 &mdash; Central Park &amp; Museum Mile</h4></div>
+        <p class="perfect-for"><b>Perfect for:</b> Culture, museums, families, relaxed sightseeing</p>
+        <ul class="highlight-chips">
+          <li>Central Park</li><li>Bethesda Terrace</li><li>Bow Bridge</li><li>Belvedere Castle</li><li>Strawberry Fields</li><li>The Met</li><li>Guggenheim</li><li>AMNH</li>
+        </ul>
+        <p class="cluster-note">Unlike Midtown, this area shouldn&rsquo;t feel rushed. Allow plenty of time to enjoy both the museums and the park.</p>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Cluster 4 &mdash; Chelsea &amp; Hudson Yards</h4></div>
+        <p class="perfect-for"><b>Perfect for:</b> Architecture, food, modern NYC</p>
+        <ul class="highlight-chips">
+          <li>High Line</li><li>Chelsea Market</li><li>Little Island</li><li>Hudson Yards</li><li>Edge</li><li>The Vessel</li><li>Whitney Museum</li>
+        </ul>
+        <p class="cluster-note">One of New York&rsquo;s easiest neighborhoods to explore on foot, and ideal for food lovers.</p>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Cluster 5 &mdash; Greenwich Village, SoHo &amp; Chinatown</h4></div>
+        <p class="perfect-for"><b>Perfect for:</b> Food, shopping, photography, neighborhood exploration</p>
+        <ul class="highlight-chips">
+          <li>Washington Square Park</li><li>Greenwich Village</li><li>Bleecker Street</li><li>SoHo</li><li>Nolita</li><li>Little Italy</li><li>Chinatown</li>
+        </ul>
+        <p class="cluster-note">Rather than focusing on attractions, this day is about wandering beautiful streets and soaking up New York&rsquo;s atmosphere.</p>
+      </div>
+      <div class="cluster-card">
+        <div class="cluster-head"><h4>Cluster 6 &mdash; Brooklyn Waterfront</h4></div>
+        <p class="perfect-for"><b>Perfect for:</b> Photography, sunset, relaxed walking</p>
+        <ul class="highlight-chips">
+          <li>Brooklyn Bridge</li><li>DUMBO</li><li>Jane&rsquo;s Carousel</li><li>Brooklyn Bridge Park</li><li>Time Out Market</li><li>Brooklyn Heights Promenade</li>
+        </ul>
+        <p class="cluster-note">Try to arrive during the late afternoon so you can enjoy golden hour and sunset over the Manhattan skyline.</p>
+      </div>
+
+      <h3 id="p4-15min">The 15-Minute Rule</h3>
+      <p>Here&rsquo;s one of the easiest ways to improve any itinerary. Ask yourself: is this attraction within a 10&ndash;15 minute walk of somewhere I&rsquo;m already visiting?</p>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; Pro Tip</div>
+        <p>If the answer is yes, add it to your day. If it requires a separate subway ride just to spend fifteen minutes there, save it for another day. This simple habit dramatically reduces travel time while making each sightseeing day feel more relaxed.</p>
+      </div>
+
+      <h3 id="p4-maps">Use Google Maps Like a Professional Trip Planner</h3>
+      <p>Instead of creating one giant list of saved places, organize them into neighborhood collections &mdash; Midtown, Lower Manhattan, Central Park, Brooklyn, Chelsea, SoHo. As your saved locations grow, you&rsquo;ll naturally begin to see complete itinerary days forming on the map.</p>
+
+      <div class="cta-dark">
+        <div class="cta-eyebrow">Pro Tip &middot; Plan Faster</div>
+        <h4>The Ultimate NYC Tourist Map</h4>
+        <p>Two maps in one: an organized Google My Maps for planning your itinerary by neighborhood, and a pre-built Google Maps list that helps you discover attractions, restaurants, viewpoints, and hidden gems while you&rsquo;re exploring NYC.</p>
+        <ul class="cta-feature-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>Hidden gems</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>Food &amp; restaurants</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>Observation decks</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>Christmas locations</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>Saved directly into Google Maps</li>
+        </ul>
+        <a class="btn btn-primary" href="https://payhip.com/b/9U4MA" target="_blank" rel="noopener">Get My NYC Map</a>
+      </div>
+
+      <h3 id="p4-golden">The Golden Rule</h3>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; Remember This</div>
+        <p>Every subway ride should take you to a new neighborhood&mdash;not to a single attraction. That&rsquo;s how locals explore New York, and it&rsquo;s how you&rsquo;ll get the most from your trip.</p>
+      </div>
+
+      <div class="part-nav">
+        <a class="prev" href="#part3"><span class="nav-label">Previous</span><span class="nav-title">Part 3 &middot; Decide Your Travel Style</span></a>
+        <a class="next" href="#part5"><span class="nav-label">Next</span><span class="nav-title">Part 5 &middot; Attraction Prioritization Matrix</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 5 ============ -->
+    <section class="part-section" id="part5" data-part="5" data-title="The Attraction Prioritization Matrix">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 5</div>
+        <h2>The Attraction Prioritization Matrix</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 5 minute read</span></div>
+      </div>
+
+      <h3 id="p5-everything">Why You Don&rsquo;t Need to See Everything</h3>
+      <p>One of the biggest mistakes first-time visitors make is trying to experience every famous attraction. The result: long days, rushed visits, constantly checking the time, and very little opportunity to actually enjoy New York.</p>
+      <p>Here&rsquo;s the truth: you are not supposed to see everything. Even lifelong New Yorkers haven&rsquo;t. The goal isn&rsquo;t to complete New York. The goal is to create unforgettable memories.</p>
+
+      <h3 id="p5-tiers">Build Priorities Before Building an Itinerary</h3>
+      <p>Before arranging attractions into days, rank every attraction on your list. This simple exercise removes an enormous amount of stress later.</p>
+
+      <div class="tier-card tier-1">
+        <div class="tier-num">1</div>
+        <div><h4>Must Do</h4><p>The attractions that define your trip. Ask: &ldquo;If I came home without seeing this, would I regret it?&rdquo; If yes, it belongs here. Maximum of 8&ndash;10 attractions &mdash; reserve these first and build your itinerary around them.</p>
+        <p class="examples">Examples: Statue of Liberty, Broadway Show, Central Park, Brooklyn Bridge, Top of the Rock</p></div>
+      </div>
+      <div class="tier-card tier-2">
+        <div class="tier-num">2</div>
+        <div><h4>Would Love to Do</h4><p>Attractions you&rsquo;re excited about but wouldn&rsquo;t be disappointed to skip if necessary. These become excellent fillers around your major attractions.</p>
+        <p class="examples">Examples: High Line, Chelsea Market, Roosevelt Island, Grand Central, Little Island, MoMA</p></div>
+      </div>
+      <div class="tier-card tier-3">
+        <div class="tier-num">3</div>
+        <div><h4>Nice Bonus</h4><p>Worth visiting only if you&rsquo;re already nearby. Never travel across Manhattan just for them &mdash; think of these as pleasant surprises rather than itinerary anchors.</p>
+        <p class="examples">Examples: Flatiron Building, Washington Mews, Pebble Beach, tiny parks, public art</p></div>
+      </div>
+      <div class="tier-card tier-4">
+        <div class="tier-num">4</div>
+        <div><h4>Save for Next Time</h4><p>This might sound strange, but intentionally deciding what <em>not</em> to see is one of the smartest planning decisions you&rsquo;ll make. New York isn&rsquo;t going anywhere.</p></div>
+      </div>
+
+      <h3 id="p5-memory">The One Amazing Memory Test</h3>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; Pro Tip</div>
+        <p>Whenever you&rsquo;re unsure how important an attraction really is, ask yourself: five years from now, would missing this genuinely disappoint me? If yes, move it to Must Do. If not, move it down. This keeps your itinerary focused on experiences you&rsquo;ll truly remember.</p>
+      </div>
+
+      <h3 id="p5-quality">Quality Over Quantity</h3>
+      <p>Many travelers measure their trip by how many attractions they visited. Experienced travelers measure it differently.</p>
+      <div class="callout callout-summary">
+        <div class="callout-title">&#9989; Quick Summary</div>
+        <p>Instead of saying &ldquo;I visited 17 attractions,&rdquo; aim to say &ldquo;I watched the sunset from Brooklyn Bridge after eating pizza in DUMBO.&rdquo; One unforgettable experience will stay with you much longer than ten rushed photo stops.</p>
+      </div>
+
+      <h3 id="p5-buffer">Don&rsquo;t Fill Every Hour</h3>
+      <div class="callout callout-mistake">
+        <div class="callout-title">&#9888;&#65039; Common Mistake</div>
+        <p>Many itinerary reviews from experienced NYC travelers point out the same mistake: people overbook themselves. Every attraction takes longer than expected &mdash; you&rsquo;ll stop for photos, discover interesting shops, find caf&eacute;s, or simply want to sit in Central Park for twenty minutes. That&rsquo;s not wasted time. That&rsquo;s the experience. Leave room for New York to surprise you.</p>
+      </div>
+
+      <div class="part-nav">
+        <a class="prev" href="#part4"><span class="nav-label">Previous</span><span class="nav-title">Part 4 &middot; The Attraction Planning System</span></a>
+        <a class="next" href="#part6"><span class="nav-label">Next</span><span class="nav-title">Part 6 &middot; Reservations to Book First</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 6 ============ -->
+    <section class="part-section" id="part6" data-part="6" data-title="Reservations You Should Book Before Your Trip">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 6</div>
+        <h2>Reservations You Should Book Before Your Trip</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 6 minute read</span></div>
+      </div>
+
+      <h3 id="p6-reverse">Your Reservations Should Build Your Itinerary</h3>
+      <p>Many travelers make this mistake: they create a detailed itinerary, then try to book tickets afterward. By then, the sunset slot is sold out, Broadway only has expensive seats left, and the restaurant is fully booked. Instead, reverse the process &mdash; book the experiences that require reservations first, then build your itinerary around them.</p>
+
+      <h3 id="p6-steps">What Should You Reserve First?</h3>
+      <p>Think of reservations as fixed pieces of a puzzle. Once they&rsquo;re on your calendar, everything else becomes easy to organize.</p>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">1</div>
+        <div><h4>Flights</h4><p>Your arrival and departure times determine how many usable sightseeing days you&rsquo;ll actually have. Avoid planning expensive attractions on your arrival day unless you&rsquo;re landing very early.</p></div>
+      </div>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">2</div>
+        <div><h4>Hotel</h4><p>Your hotel location influences every single day of your trip. Choosing the right neighborhood often saves more time than choosing the &ldquo;best&rdquo; hotel.</p></div>
+      </div>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">3</div>
+        <div><h4>Broadway Shows</h4><p>Should almost always be booked before anything else. Popular productions can sell out weeks &mdash; or months &mdash; in advance, especially during Christmas, Thanksgiving, Spring Break, and summer holidays.</p></div>
+      </div>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">4</div>
+        <div><h4>Observation Decks</h4><p>If you&rsquo;re only visiting one, try to book a sunset time slot &mdash; you&rsquo;ll experience daytime views, golden hour, sunset, blue hour, and the night skyline. Five completely different views from one ticket.</p></div>
+      </div>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">5</div>
+        <div><h4>Statue of Liberty</h4><p>General ferry tickets are usually available. For Pedestal or Crown Access, reserve well in advance, especially during busy travel periods.</p></div>
+      </div>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">6</div>
+        <div><h4>Museums &amp; Tours</h4><p>Many museums now offer timed entry. Booking ahead lets you choose the most convenient time while avoiding unnecessary queues &mdash; the same applies to guided tours, harbor cruises, and seasonal events.</p></div>
+      </div>
+      <div class="tier-card" style="grid-template-columns:auto 1fr;">
+        <div class="tier-num" style="background:var(--navy);">7</div>
+        <div><h4>Restaurants</h4><p>New York has more than enough places to eat without making reservations. But for famous or Michelin-starred venues, booking ahead is essential &mdash; popular restaurants release reservations weeks in advance and fill quickly.</p></div>
+      </div>
+
+      <h3 id="p6-timeline">A Simple Reservation Timeline</h3>
+      <div class="timeline-wrap">
+        <div class="timeline">
+          <div class="timeline-stop">
+            <div class="dot"></div>
+            <div class="when">3&ndash;6 Months Before</div>
+            <ul><li>Flights</li><li>Hotels</li><li>Broadway</li><li>Holiday travel</li><li>Christmas experiences</li></ul>
+          </div>
+          <div class="timeline-stop">
+            <div class="dot"></div>
+            <div class="when">1&ndash;3 Months Before</div>
+            <ul><li>Observation decks</li><li>Statue of Liberty</li><li>Museums</li><li>Guided tours</li><li>Seasonal events</li></ul>
+          </div>
+          <div class="timeline-stop">
+            <div class="dot"></div>
+            <div class="when">2&ndash;4 Weeks Before</div>
+            <ul><li>Restaurants</li><li>Rooftop bars</li><li>Food tours</li><li>Specialty experiences</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout callout-mistake">
+        <div class="callout-title">&#9888;&#65039; Don&rsquo;t Stack Reservations Back-to-Back</div>
+        <p>One of the easiest ways to ruin an itinerary is booking timed attractions too close together. Instead, allow breathing room: one major reservation in the morning, lunch, flexible sightseeing, and one evening reservation. This gives you time to enjoy unexpected discoveries without constantly checking your watch.</p>
+      </div>
+
+      <div class="cta-dark">
+        <div class="cta-eyebrow">Pro Tip &middot; Stay Flexible</div>
+        <h4>Reserve Now, Pay Later</h4>
+        <p>If you&rsquo;re still finalizing your itinerary, you don&rsquo;t have to pay for everything upfront. Many tours and attractions on Viator let you reserve now and pay later, so you can lock in your preferred date and time while keeping your plans flexible. Most eligible bookings also include free cancellation up to 24 hours before the experience starts.</p>
+        <a class="btn btn-primary" href="https://www.viator.com/New-York-City/d687-ttd?pid=P00171942&amp;mcid=42383&amp;medium=link" target="_blank" rel="noopener">Browse Tours &amp; Attractions</a>
+      </div>
+
+      <h3 id="p6-build">Build Your Days Around Fixed Reservations</h3>
+      <p>Once you&rsquo;ve booked your major experiences, the rest of your itinerary becomes surprisingly simple. For example:</p>
+      <div class="flow">
+        <div class="flow-step">SUMMIT One Vanderbilt</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Walk to Grand Central Terminal</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Bryant Park</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">New York Public Library</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Lunch nearby</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Rockefeller Center</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Broadway Show</div>
+      </div>
+      <p>One reservation naturally creates an entire sightseeing day.</p>
+
+      <h3 id="p6-checklist">Your Reservation Checklist</h3>
+      <div class="checklist-block">
+        <div class="checklist-head">
+          <h4>Confirm you&rsquo;ve booked everything that could sell out</h4>
+          <button class="copy-btn" data-copy-target="checklist-reservations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy</button>
+        </div>
+        <ul class="check-items" id="checklist-reservations">
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Flights</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Hotel</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Broadway (if applicable)</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Observation Deck</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Statue of Liberty (if visiting)</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Museums or Tours</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Special Restaurants</li>
+        </ul>
+      </div>
+      <p>Once these anchors are in place, you&rsquo;re ready to start building your daily itinerary with confidence instead of hoping tickets will still be available.</p>
+
+      <div class="part-nav">
+        <a class="prev" href="#part5"><span class="nav-label">Previous</span><span class="nav-title">Part 5 &middot; Attraction Prioritization Matrix</span></a>
+        <a class="next" href="#part7"><span class="nav-label">Next</span><span class="nav-title">Part 7 &middot; The Perfect Day Formula</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 7 ============ -->
+    <section class="part-section" id="part7" data-part="7" data-title="The Perfect Day Formula">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 7</div>
+        <h2>The Perfect Day Formula</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 7 minute read</span></div>
+      </div>
+
+      <h3 id="p7-secret">The Secret to a Well-Planned NYC Day</h3>
+      <p>By now, you&rsquo;ve learned how to choose the right attractions, organize them by neighborhood, and prioritize what matters most. The next step is learning how to structure each sightseeing day.</p>
+      <p>One of the biggest mistakes first-time visitors make is treating every hour equally &mdash; scheduling an observation deck at noon, visiting Central Park during the hottest part of the day, eating lunch on the opposite side of Manhattan, and finishing with two more museums before dinner. The result: lots of time spent commuting, too much walking, and very little time actually enjoying New York.</p>
+
+      <h3 id="p7-phases">The Ideal NYC Sightseeing Day</h3>
+      <p>Think of every day as having several phases. Each phase is better suited to certain experiences.</p>
+
+      <div class="day-phase">
+        <div class="phase-time">7:30&ndash;10:00 AM<br>Morning</div>
+        <div class="phase-body">
+          <p>The most peaceful time to explore New York. Lighting is beautiful, temperatures are cooler, and you&rsquo;ll enjoy many attractions before crowds arrive.</p>
+          <ul><li>Walking across the Brooklyn Bridge</li><li>Exploring Central Park</li><li>Photographing DUMBO</li><li>Statue of Liberty on the first ferry</li><li>Times Square before it fills with tourists</li></ul>
+        </div>
+      </div>
+      <div class="day-phase">
+        <div class="phase-time">10:00 AM&ndash;12:30 PM<br>Late Morning</div>
+        <div class="phase-body">
+          <p>Usually the perfect time for your first major attraction, after outdoor sightseeing is complete.</p>
+          <ul><li>SUMMIT One Vanderbilt</li><li>Top of the Rock</li><li>Empire State Building</li><li>The Met</li><li>AMNH</li><li>One World Observatory</li></ul>
+        </div>
+      </div>
+      <div class="day-phase">
+        <div class="phase-time">12:30&ndash;2:00 PM<br>Lunch</div>
+        <div class="phase-body">
+          <p>One of the simplest ways to waste time in New York is chasing a famous restaurant across the city. Eat where you already are &mdash; the goal isn&rsquo;t simply famous food, it&rsquo;s keeping your day efficient while still enjoying great meals.</p>
+        </div>
+      </div>
+      <div class="day-phase">
+        <div class="phase-time">2:00&ndash;5:00 PM<br>Afternoon</div>
+        <div class="phase-body">
+          <p>Your energy will probably begin to drop &mdash; the perfect time for slower experiences.</p>
+          <ul><li>Museums</li><li>Shopping</li><li>Markets</li><li>Food halls</li><li>Neighborhood exploration</li><li>Coffee breaks</li></ul>
+        </div>
+      </div>
+      <div class="day-phase">
+        <div class="phase-time">5:00 PM&ndash;Sunset<br>Late Afternoon</div>
+        <div class="phase-body">
+          <p>One of the most underrated times of day &mdash; crowds thin, light softens, and the city feels more relaxed. One of the best times to be outdoors for photography.</p>
+          <ul><li>High Line</li><li>Hudson River Park</li><li>Little Island</li><li>Central Park</li><li>Brooklyn Bridge Park</li><li>Brooklyn Heights Promenade</li></ul>
+        </div>
+      </div>
+      <div class="day-phase">
+        <div class="phase-time">Evening</div>
+        <div class="phase-body">
+          <p>Rather than squeezing multiple activities into the evening, choose one memorable experience and allow yourself time to enjoy it instead of constantly watching the clock.</p>
+          <ul><li>Broadway Show</li><li>Observation deck</li><li>Rooftop bar</li><li>Sunset cruise</li><li>Fine dining</li><li>Jazz club or comedy show</li></ul>
+        </div>
+      </div>
+
+      <h3 id="p7-221">The &ldquo;2 + 2 + 1&rdquo; Rule</h3>
+      <p>One of the easiest ways to avoid overplanning is to follow this simple formula. Every sightseeing day should include:</p>
+      <div class="card-grid cols-3">
+        <div class="card"><div class="card-icon">2</div><h4>Major Attractions</h4><p>e.g. SUMMIT One Vanderbilt &amp; a Broadway Show</p></div>
+        <div class="card"><div class="card-icon">2</div><h4>Minor Attractions</h4><p>e.g. Bryant Park &amp; Grand Central Terminal</p></div>
+        <div class="card"><div class="card-icon">1</div><h4>Neighborhood</h4><p>e.g. Midtown Manhattan</p></div>
+      </div>
+      <p>That&rsquo;s already a complete day. Anything beyond this is simply a bonus.</p>
+
+      <h3 id="p7-buffer">Build Buffer Time Into Every Day</h3>
+      <div class="callout callout-mistake">
+        <div class="callout-title">&#9888;&#65039; Common Mistake</div>
+        <p>People underestimate how long sightseeing actually takes. You&rsquo;ll stop to take photos, browse shops, grab coffee, watch street performers, rest your feet, or admire the skyline. These moments aren&rsquo;t interruptions &mdash; they&rsquo;re part of the experience. Leave at least <strong>30&ndash;60 minutes of flexibility</strong> between major activities.</p>
+      </div>
+
+      <h3 id="p7-alternate">Alternate Busy Days With Relaxed Days</h3>
+      <p>Not every day should feel like a marathon. A good itinerary alternates high-energy days with slower ones.</p>
+      <div class="card-grid cols-3">
+        <div class="card"><div class="card-tag">Day 1 &middot; High Energy</div><p>Midtown sightseeing, Broadway, observation deck</p></div>
+        <div class="card"><div class="card-tag">Day 2 &middot; Relaxed</div><p>Central Park, the Met, relaxed dinner</p></div>
+        <div class="card"><div class="card-tag">Day 3 &middot; High Energy</div><p>Lower Manhattan, Brooklyn Bridge, DUMBO</p></div>
+      </div>
+      <p>This balance keeps your energy high throughout your trip instead of leaving you exhausted by the third day.</p>
+
+      <h3 id="p7-checklist">Your Daily Planning Checklist</h3>
+      <div class="checklist-block">
+        <div class="checklist-head">
+          <h4>Before finalizing each sightseeing day, ask yourself</h4>
+          <button class="copy-btn" data-copy-target="checklist-daily"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy</button>
+        </div>
+        <ul class="check-items" id="checklist-daily">
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Are all my attractions in the same neighborhood?</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Do I have more than two timed reservations?</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Have I planned lunch nearby?</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Do I have buffer time?</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Will I be walking too much?</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Am I ending the day with something memorable?</li>
+        </ul>
+      </div>
+
+      <div class="part-nav">
+        <a class="prev" href="#part6"><span class="nav-label">Previous</span><span class="nav-title">Part 6 &middot; Reservations to Book First</span></a>
+        <a class="next" href="#part8"><span class="nav-label">Next</span><span class="nav-title">Part 8 &middot; Transportation Strategy</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 8 ============ -->
+    <section class="part-section" id="part8" data-part="8" data-title="Transportation Strategy">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 8</div>
+        <h2>Transportation Strategy</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 6 minute read</span></div>
+      </div>
+
+      <h3 id="p8-smart">Getting Around New York the Smart Way</h3>
+      <p>One of the biggest concerns first-time visitors have is transportation. Fortunately, New York is one of the easiest cities in the world to explore without a car. In fact, renting a car is usually one of the worst decisions you can make &mdash; traffic is unpredictable, parking is expensive, and most major attractions are connected by one of the world&rsquo;s largest public transportation systems.</p>
+      <p>The real challenge isn&rsquo;t learning how to get around. It&rsquo;s knowing when to walk and when to ride.</p>
+
+      <h3 id="p8-golden">The Golden Rule</h3>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; Remember This</div>
+        <p><strong>Walk within neighborhoods. Take the subway between neighborhoods.</strong> This single habit will save you hours over the course of your trip. Ride the subway to Midtown, spend several hours exploring everything on foot, and only return to the subway when you&rsquo;re ready to move to another part of the city. Simple. Efficient. Exactly how experienced visitors explore New York.</p>
+      </div>
+
+      <h3 id="p8-walk">Walking Is Part of the Experience</h3>
+      <p>New York is designed for walking. Many attractions are surprisingly close together, especially in Midtown, Lower Manhattan, Chelsea, and SoHo. Walking lets you discover hidden caf&eacute;s, beautiful architecture, street art, small parks, local bakeries, and interesting shops. Some of the city&rsquo;s best moments happen between attractions rather than at them.</p>
+      <div class="callout callout-local">
+        <div class="callout-title">&#128205; Local Tip</div>
+        <p>Most visitors average between <strong>20,000 and 30,000 steps every day</strong>. Comfortable shoes are probably the most important thing you&rsquo;ll pack. Other essentials: refillable water bottle, portable phone charger, small backpack, and weather-appropriate clothing.</p>
+      </div>
+
+      <h3 id="p8-subway">The Subway</h3>
+      <p>The fastest and cheapest way to travel between neighborhoods. Don&rsquo;t let the map intimidate you &mdash; Google Maps and Citymapper make navigation incredibly simple. Most visitors only need to know three things: enter the correct station, board the correct train, and exit near your destination. That&rsquo;s it. Today, most travelers simply tap a contactless credit card, phone, or smartwatch using <span class="term">OMNY<span class="tip">New York&rsquo;s contactless fare payment system &mdash; tap a card, phone, or smartwatch to ride.</span></span>, making subway travel easier than ever.</p>
+
+      <h3 id="p8-bus">When Should You Take the Bus?</h3>
+      <p>Although slower than the subway, buses can be useful when you&rsquo;re tired after a long day, it&rsquo;s raining, you want a scenic ride above ground, or your destination isn&rsquo;t close to a subway station. They&rsquo;re also a good option for shorter cross-town trips where subway transfers would be inconvenient.</p>
+
+      <h3 id="p8-ferry">Ferries Are Transportation and Sightseeing Combined</h3>
+      <p>New York&rsquo;s ferry network offers some of the best skyline views in the city. Whenever possible, consider taking a ferry instead of the subway if it fits your route &mdash; you&rsquo;ll enjoy incredible views while still getting where you need to go. The Staten Island Ferry is especially popular because it offers fantastic views of the Statue of Liberty at no cost.</p>
+
+      <h3 id="p8-uber">When Should You Use Uber or Taxis?</h3>
+      <p>Ride-sharing and taxis are ideal when arriving from the airport, carrying luggage, traveling late at night, traveling as a group, or visiting areas with limited subway access. However, avoid relying on them during rush hour &mdash; in Midtown traffic, walking is often faster.</p>
+
+      <h3 id="p8-mistakes">Transportation Mistakes to Avoid</h3>
+      <div class="callout callout-mistake">
+        <div class="callout-title">&#9888;&#65039; Common Mistakes</div>
+        <p>Taking the subway for one stop, returning to your hotel between activities, using Uber for every journey, crossing Manhattan multiple times each day, and underestimating walking distances. Instead, group attractions properly and let the transportation system work for you.</p>
+      </div>
+
+      <h3 id="p8-apps">Essential Apps</h3>
+      <div class="checklist-block">
+        <div class="checklist-head">
+          <h4>Download before arriving in New York</h4>
+          <button class="copy-btn" data-copy-target="checklist-apps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy</button>
+        </div>
+        <ul class="check-items" id="checklist-apps">
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Google Maps</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Citymapper</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>MTA App</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Weather App</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Airline App</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span>Broadway Ticket App (if applicable)</li>
+        </ul>
+      </div>
+      <p>These apps remove almost all of the stress from navigating the city.</p>
+
+      <div class="part-nav">
+        <a class="prev" href="#part7"><span class="nav-label">Previous</span><span class="nav-title">Part 7 &middot; The Perfect Day Formula</span></a>
+        <a class="next" href="#part9"><span class="nav-label">Next</span><span class="nav-title">Part 9 &middot; Budget Planning Strategy</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 9 ============ -->
+    <section class="part-section" id="part9" data-part="9" data-title="Budget Planning Strategy">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 9</div>
+        <h2>Budget Planning Strategy</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 6 minute read</span></div>
+      </div>
+
+      <h3 id="p9-spend">Spend Money Where It Matters Most</h3>
+      <p>New York has a reputation for being expensive, and it certainly can be. But it&rsquo;s also one of the easiest cities to control your spending if you plan ahead. The biggest mistake isn&rsquo;t spending too much &mdash; it&rsquo;s spending on the wrong things. Your goal isn&rsquo;t to spend as little as possible. It&rsquo;s to spend on the experiences you&rsquo;ll actually remember.</p>
+
+      <h3 id="p9-categories">Break Your Budget Into Categories</h3>
+      <p>Rather than creating one large budget, divide your spending into categories. This makes it much easier to see where your money is going.</p>
+      <ul class="tag-grid">
+        <li><span class="dot"></span>Accommodation</li>
+        <li><span class="dot"></span>Food &amp; Drinks</li>
+        <li><span class="dot"></span>Transportation</li>
+        <li><span class="dot"></span>Attractions</li>
+        <li><span class="dot"></span>Shopping</li>
+        <li><span class="dot"></span>Entertainment</li>
+        <li><span class="dot"></span>Emergency Fund</li>
+      </ul>
+
+      <h3 id="p9-styles">Three Common Budget Styles</h3>
+      <p>Tap a style below to see what to expect.</p>
+      <div class="budget-cards" id="budgetCards">
+        <button class="budget-card" data-budget="budget"><div class="b-title">Budget Traveler</div><div class="b-sub">Focus on value</div></button>
+        <button class="budget-card" data-budget="mid"><div class="b-title">Mid-Range Traveler</div><div class="b-sub">The most common choice</div></button>
+        <button class="budget-card" data-budget="luxury"><div class="b-title">Luxury Traveler</div><div class="b-sub">Premium experiences</div></button>
+      </div>
+      <div class="budget-detail" id="budgetDetailBudget" data-budget-detail="budget">
+        <ul>
+          <li>Budget hotels or hostels</li>
+          <li>Public transportation</li>
+          <li>Pizza, bagels, food halls</li>
+          <li>Mostly free attractions</li>
+          <li>One or two paid experiences</li>
+        </ul>
+      </div>
+      <div class="budget-detail" id="budgetDetailMid" data-budget-detail="mid">
+        <ul>
+          <li>Comfortable hotel</li>
+          <li>One major paid attraction each day</li>
+          <li>Mix of casual and sit-down restaurants</li>
+          <li>Broadway or observation deck</li>
+          <li>Occasional shopping</li>
+        </ul>
+      </div>
+      <div class="budget-detail" id="budgetDetailLuxury" data-budget-detail="luxury">
+        <ul>
+          <li>Luxury hotels</li>
+          <li>Fine dining</li>
+          <li>Cocktail bars</li>
+          <li>Private tours</li>
+          <li>Designer shopping</li>
+          <li>Premium Broadway seats</li>
+        </ul>
+      </div>
+
+      <h3 id="p9-hidden">Hidden Costs People Forget</h3>
+      <div class="callout callout-mistake">
+        <div class="callout-title">&#9888;&#65039; Common Mistake</div>
+        <p>Many visitors budget only for hotels and attractions. But small expenses add up surprisingly quickly &mdash; remember to account for sales tax, hotel fees, restaurant tips, airport transportation, coffee, snacks, drinks, souvenirs, and impulse shopping. Always keep an emergency buffer. You&rsquo;ll almost certainly use part of it.</p>
+      </div>
+
+      <h3 id="p9-save">Where to Save Money</h3>
+      <div class="callout callout-summary">
+        <div class="callout-title">&#9989; Quick Summary</div>
+        <p>Walking instead of taxis, public transportation, pizza and delis for lunch, free attractions, parks, museums with free admission days, the Staten Island Ferry, and neighborhood bakeries instead of tourist caf&eacute;s.</p>
+      </div>
+
+      <h3 id="p9-splurge">Where You Should Splurge</h3>
+      <div class="callout callout-splurge">
+        <div class="callout-title">&#11088; Worth the Splurge</div>
+        <p>A Broadway show, one observation deck, a memorable dinner, or a guided tour you&rsquo;re genuinely excited about. You&rsquo;ll remember these experiences long after you&rsquo;ve forgotten how much they cost.</p>
+      </div>
+
+      <h3 id="p9-pass">Should You Buy an Attraction Pass?</h3>
+      <p>Attraction passes can offer excellent value&mdash;but only in the right situation. Don&rsquo;t buy one simply because it sounds like a good deal.</p>
+      <div class="flow">
+        <div class="flow-step">Build your itinerary</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Count how many included attractions you&rsquo;ll actually visit</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">Compare the total cost</div>
+        <div class="flow-arrow">&#8595;</div>
+        <div class="flow-step">If it saves money, buy it &mdash; if not, skip it</div>
+      </div>
+      <p><strong>Build your itinerary first. Buy your pass second.</strong></p>
+
+      <div class="part-nav">
+        <a class="prev" href="#part8"><span class="nav-label">Previous</span><span class="nav-title">Part 8 &middot; Transportation Strategy</span></a>
+        <a class="next" href="#part10"><span class="nav-label">Next</span><span class="nav-title">Part 10 &middot; Choosing Your Neighborhood</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PART 10 ============ -->
+    <section class="part-section" id="part10" data-part="10" data-title="Choosing the Best Neighborhood to Stay">
+      <div class="part-divider">
+        <div class="part-eyebrow">PART 10</div>
+        <h2>Choosing the Best Neighborhood to Stay</h2>
+        <div class="part-meta"><span>&#9201;&#65039; 3 minute read</span></div>
+      </div>
+
+      <h3 id="p10-location">Your Hotel Location Can Make or Break Your Trip</h3>
+      <p>When choosing a hotel, most people compare room size, reviews, breakfast, and amenities. Those things matter. But one factor matters far more than all of them combined:</p>
+      <div class="callout callout-tip">
+        <div class="callout-title">&#128161; The Factor That Matters Most</div>
+        <p><strong>Location.</strong> A modest hotel in the right neighborhood will usually give you a much better trip than a luxury hotel far from the attractions you plan to visit. The less time you spend commuting, the more time you&rsquo;ll spend enjoying New York.</p>
+      </div>
+
+      <h3 id="p10-cta">The Full Neighborhood Breakdown</h3>
+      <p>For a detailed guide on where to stay in NYC based on your itinerary, see the full breakdown below.</p>
+      <div class="cta-dark">
+        <div class="cta-eyebrow">Where to Stay</div>
+        <h4>The Complete NYC Hotels Guide</h4>
+        <p>A detailed, neighborhood-by-neighborhood breakdown of where to stay in New York City based on your itinerary, travel style, and budget.</p>
+        <a class="btn btn-primary" href="https://everythinginnyc.blogspot.com/2026/04/nyc-hotels-guide-where-to-stay-based-on.html" target="_blank" rel="noopener">Read the Hotels Guide</a>
+      </div>
+
+      <div class="part-nav">
+        <a class="prev" href="#part9"><span class="nav-label">Previous</span><span class="nav-title">Part 9 &middot; Budget Planning Strategy</span></a>
+        <a class="next" href="#top"><span class="nav-label">Finished!</span><span class="nav-title">Back to the Top</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="sidebar-right">
+    <div class="label">On This Page</div>
+    <ul class="onpage-list" id="onPageList"></ul>
+  </aside>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <h3>Continue Your NYC Planning</h3>
+    <p class="sub">Keep building your perfect trip with these resources.</p>
+    <div class="footer-cards">
+      <a class="footer-card" href="https://payhip.com/b/9U4MA" target="_blank" rel="noopener">
+        <div class="fc-title">NYC Tourist Google Map</div>
+        <div class="fc-sub">260+ pins, organized by neighborhood</div>
+      </a>
+      <a class="footer-card" href="https://www.viator.com/New-York-City/d687-ttd?pid=P00171942&mcid=42383&medium=link" target="_blank" rel="noopener">
+        <div class="fc-title">Tours &amp; Attractions</div>
+        <div class="fc-sub">Reserve now, pay later on Viator</div>
+      </a>
+      <a class="footer-card" href="https://everythinginnyc.blogspot.com/2026/04/nyc-hotels-guide-where-to-stay-based-on.html" target="_blank" rel="noopener">
+        <div class="fc-title">NYC Hotels Guide</div>
+        <div class="fc-sub">Where to stay based on your itinerary</div>
+      </a>
+      <a class="footer-card" href="#part8">
+        <div class="fc-title">Transportation Guide</div>
+        <div class="fc-sub">Part 8 of this guide</div>
+      </a>
+      <a class="footer-card" href="#part9">
+        <div class="fc-title">Budget Planning</div>
+        <div class="fc-sub">Part 9 of this guide</div>
+      </a>
+      <a class="footer-card" href="#top">
+        <div class="fc-title">Back to Top</div>
+        <div class="fc-sub">Restart the guide</div>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      <span>The Ultimate NYC Itinerary Guide &middot; Updated June 2026</span>
+      <span>10 Parts &middot; Complete Planning System</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <div class="sc-text"><b>Plan faster</b>Get the NYC Tourist Google Map</div>
+  <a class="btn btn-primary" href="https://payhip.com/b/9U4MA" target="_blank" rel="noopener">Get Map</a>
+  <button class="sc-close" id="stickyCtaClose" aria-label="Dismiss">&times;</button>
+</div>
+
+<script>
+(function(){
+  var parts = Array.prototype.slice.call(document.querySelectorAll('.part-section'));
+  var subsByPart = {};
+  parts.forEach(function(sec){
+    var pn = sec.getAttribute('data-part');
+    var heads = Array.prototype.slice.call(sec.querySelectorAll('h3[id]'));
+    subsByPart[pn] = heads.map(function(h){ return {id:h.id, text:h.textContent}; });
+  });
+
+  // Build TOC (desktop + mobile)
+  function buildToc(container){
+    var ul = document.createElement('div');
+    parts.forEach(function(sec){
+      var pn = sec.getAttribute('data-part');
+      var title = sec.getAttribute('data-title');
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = '#' + sec.id;
+      a.setAttribute('data-part-link', pn);
+      a.innerHTML = '<span class="toc-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Part ' + pn + ' &middot; ' + title + '</span>';
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    container.innerHTML = ul.innerHTML;
+  }
+  buildToc(document.getElementById('tocListDesktop'));
+  buildToc(document.getElementById('tocListMobile'));
+
+  var allTocLinks = Array.prototype.slice.call(document.querySelectorAll('[data-part-link]'));
+
+  // Right sidebar render
+  var onPageList = document.getElementById('onPageList');
+  var currentRenderedPart = null;
+  function renderOnPage(partNum){
+    if(currentRenderedPart === partNum) return;
+    currentRenderedPart = partNum;
+    var subs = subsByPart[partNum] || [];
+    onPageList.innerHTML = subs.map(function(s){
+      return '<li><a href="#' + s.id + '" data-sub-link="' + s.id + '">' + s.text + '</a></li>';
+    }).join('');
+  }
+  if(parts.length){ renderOnPage(parts[0].getAttribute('data-part')); }
+
+  // Progress bar + mini progress
+  var progressFill = document.getElementById('progressFill');
+  var progressLabel = document.getElementById('progressLabel');
+  var miniPct = document.getElementById('miniPct');
+  var miniBarFill = document.getElementById('miniBarFill');
+  var stickyCta = document.getElementById('stickyCta');
+  var stickyCtaDismissed = false;
+
+  function onScroll(){
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop/docHeight)*100)) : 0;
+    progressFill.style.width = pct + '%';
+    progressLabel.textContent = Math.round(pct) + '% Complete';
+    miniPct.textContent = Math.round(pct) + '%';
+    miniBarFill.style.width = pct + '%';
+
+    if(pct > 25 && !stickyCtaDismissed){
+      stickyCta.classList.add('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  document.getElementById('stickyCtaClose').addEventListener('click', function(){
+    stickyCta.classList.remove('show');
+    stickyCtaDismissed = true;
+  });
+
+  // Scrollspy for parts (left sidebar + right sidebar content)
+  var partObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var pn = entry.target.getAttribute('data-part');
+        allTocLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('data-part-link') === pn);
+          var pnNum = parseInt(pn, 10);
+          var aNum = parseInt(a.getAttribute('data-part-link'), 10);
+          a.classList.toggle('done', aNum < pnNum);
+        });
+        renderOnPage(pn);
+        bindSubLinks();
+      }
+    });
+  }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+  parts.forEach(function(sec){ partObserver.observe(sec); });
+
+  // Scrollspy for subheadings (right sidebar)
+  var allH3 = Array.prototype.slice.call(document.querySelectorAll('h3[id]'));
+  var subObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.id;
+        var links = document.querySelectorAll('[data-sub-link]');
+        links.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('data-sub-link') === id);
+        });
+      }
+    });
+  }, {rootMargin: '-10% 0px -75% 0px', threshold: 0});
+  allH3.forEach(function(h){ subObserver.observe(h); });
+
+  function bindSubLinks(){ /* links are anchors, no extra binding needed */ }
+
+  // Mobile drawer
+  var drawer = document.getElementById('drawer');
+  var overlay = document.getElementById('drawerOverlay');
+  function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
+  function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
+  document.getElementById('menuOpenBtn').addEventListener('click', openDrawer);
+  document.getElementById('drawerCloseBtn').addEventListener('click', closeDrawer);
+  overlay.addEventListener('click', closeDrawer);
+  document.getElementById('tocListMobile').addEventListener('click', function(e){
+    if(e.target.closest('a')) closeDrawer();
+  });
+
+  // Copy buttons
+  Array.prototype.slice.call(document.querySelectorAll('.copy-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var targetId = btn.getAttribute('data-copy-target');
+      var list = document.getElementById(targetId);
+      var items = Array.prototype.slice.call(list.querySelectorAll('li')).map(function(li){
+        return '- ' + li.textContent.trim();
+      });
+      var text = items.join('\n');
+      var label = btn.innerHTML;
+      function done(){
+        btn.innerHTML = 'Copied!';
+        setTimeout(function(){ btn.innerHTML = label; }, 1600);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(done);
+      } else {
+        done();
+      }
+    });
+  });
+
+  // Budget interactive cards
+  var budgetCards = Array.prototype.slice.call(document.querySelectorAll('.budget-card'));
+  var budgetDetails = Array.prototype.slice.call(document.querySelectorAll('.budget-detail'));
+  function selectBudget(key){
+    budgetCards.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-budget') === key); });
+    budgetDetails.forEach(function(d){ d.classList.toggle('show', d.getAttribute('data-budget-detail') === key); });
+  }
+  budgetCards.forEach(function(c){
+    c.addEventListener('click', function(){ selectBudget(c.getAttribute('data-budget')); });
+  });
+  selectBudget('mid');
+
+})();
+</script>
+</body>
+</html>
